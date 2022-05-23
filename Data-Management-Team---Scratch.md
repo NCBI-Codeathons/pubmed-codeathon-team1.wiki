@@ -13,6 +13,7 @@ This is a scratch page for tracking links, questions, etc...
 * Potential sources of demographic data for baselines
   * [AAMC](https://www.aamc.org/data-reports/students-residents/report/facts) for US Medical School Gender & Race/Ethnicity
   * [Nature Index](https://www.natureindex.com/annual-tables/2021/institution/academic/all) (US and International) for Country and Institution
+  * [CIA](https://www.cia.gov/the-world-factbook/field/ethnic-groups/) for International Ethnic Groups
   * <https://www.zippia.com/researcher-jobs/demographics/> - some random site found by googling
 
 ## Tasks
