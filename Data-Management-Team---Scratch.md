@@ -15,3 +15,9 @@ This is a scratch page for tracking links, questions, etc...
 * [ ] investigate https://icite.od.nih.gov
 * [ ] investigate coding author sex/gender
 * [ ] usable jupyter notebook
+
+## Papers someone mentioned
+
+* [The gender of first and last authors was assessed based on the US Social Security Administration infant name database from 1932 to 2020.](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2790108)
+* [Gendered Authorship and Demographic Research: An Analysis of 50 Years of Demography](https://pubmed.ncbi.nlm.nih.gov/27401304/)
+* [Association of Author Gender With Sex Bias in Surgical Research](https://pubmed.ncbi.nlm.nih.gov/29590329/)
