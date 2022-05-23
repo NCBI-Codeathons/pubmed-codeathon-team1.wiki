@@ -8,13 +8,14 @@ This is a scratch page for tracking links, questions, etc...
 
 * [Medical Subject Headings (MeSH)](https://www.nlm.nih.gov/databases/download/mesh.html)
 * [MetaMap](https://lhncbc.nlm.nih.gov/ii/tools/MetaMap.html)
+* Census race and ethnicity by name
 
 ## Tasks
 
 * [ ] Investigate and pick API
-* [ ] Explore query dataset on AWS in pandas
+* [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
 * [ ] investigate https://icite.od.nih.gov
-* [ ] investigate how to code author sex/gender
+* [ ] investigate how to code author sex/gender (Brooks and Ben)
 * [ ] usable jupyter notebook
 
 ## Papers someone mentioned
