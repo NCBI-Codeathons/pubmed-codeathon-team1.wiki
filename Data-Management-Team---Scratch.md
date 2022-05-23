@@ -13,6 +13,7 @@ This is a scratch page for tracking links, questions, etc...
   * [AAMC](https://www.aamc.org/data-reports/students-residents/report/facts)
   * [ACGME](https://www.acgme.org/newsroom/2021/10/acgme-releases-2020-2021-statistics-on-graduate-medical-education-programs-and-resident-physicians/)
   * <https://www.zippia.com/researcher-jobs/demographics/> - some random site found by googling
+  * Nature Index (US and International) (https://www.natureindex.com/annual-tables/2021/institution/academic/all) 
 
 ## Tasks
 
