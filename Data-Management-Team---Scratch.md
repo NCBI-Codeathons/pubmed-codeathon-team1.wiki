@@ -16,11 +16,11 @@ This is a scratch page for tracking links, questions, etc...
 
 ## Tasks
 
-* [ ] Investigate and pick API
+* [ ] Investigate and pick API (Brian and Caroline)
 * [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
 * [ ] investigate https://icite.od.nih.gov
 * [ ] investigate how to code author sex/gender (Brooks and Ben)
-* [ ] usable jupyter notebook
+* [ ] usable jupyter notebook 
 
 ## Papers someone mentioned
 
