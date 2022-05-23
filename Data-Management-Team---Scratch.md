@@ -9,6 +9,7 @@ This is a scratch page for tracking links, questions, etc...
 * [Medical Subject Headings (MeSH)](https://www.nlm.nih.gov/databases/download/mesh.html)
 * [MetaMap](https://lhncbc.nlm.nih.gov/ii/tools/MetaMap.html)
 * Census race and ethnicity by name
+  * [Python Package for Ethnicity Classification](https://pypi.org/project/ethnicolr/)
 * Potential sources of demographic data for baselines
   * [AAMC](https://www.aamc.org/data-reports/students-residents/report/facts) for US Medical School Gender & Race/Ethnicity
   * [Nature Index](https://www.natureindex.com/annual-tables/2021/institution/academic/all) (US and International) for Country and Institution
@@ -20,7 +21,6 @@ This is a scratch page for tracking links, questions, etc...
 * [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
 * [ ] investigate https://icite.od.nih.gov
 * [ ] investigate how to code author sex/gender (Brooks and Ben)
-  * Python Package for Ethnicity Classification (https://pypi.org/project/ethnicolr/)
 * [ ] usable jupyter notebook 
 
 ## Papers someone mentioned
