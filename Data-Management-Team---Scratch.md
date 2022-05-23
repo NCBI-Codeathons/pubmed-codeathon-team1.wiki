@@ -7,6 +7,7 @@ This is a scratch page for tracking links, questions, etc...
 ## Datasets of interest
 
 * [Medical Subject Headings (MeSH)](https://www.nlm.nih.gov/databases/download/mesh.html)
+* [MetaMap](https://lhncbc.nlm.nih.gov/ii/tools/MetaMap.html)
 
 ## Tasks
 
