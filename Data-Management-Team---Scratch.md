@@ -12,3 +12,4 @@ This is a scratch page for tracking links, questions, etc...
 * [ ] Explore datasets in pandas
 * [ ] investigate https://icite.od.nih.gov
 * [ ] investigate coding author sex/gender
+* [ ] usable jupyter notebook
