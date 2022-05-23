@@ -12,7 +12,6 @@ This is a scratch page for tracking links, questions, etc...
 * Potential sources of demographic data for baselines
   * [AAMC](https://www.aamc.org/data-reports/students-residents/report/facts)
   * [ACGME](https://www.acgme.org/newsroom/2021/10/acgme-releases-2020-2021-statistics-on-graduate-medical-education-programs-and-resident-physicians/)
-  * ClinicalTrials?
   * <https://www.zippia.com/researcher-jobs/demographics/> - some random site found by googling
 
 ## Tasks
@@ -21,6 +20,7 @@ This is a scratch page for tracking links, questions, etc...
 * [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
 * [ ] investigate https://icite.od.nih.gov
 * [ ] investigate how to code author sex/gender (Brooks and Ben)
+  * Python Package for Ethnicity Classification (https://pypi.org/project/ethnicolr/)
 * [ ] usable jupyter notebook 
 
 ## Papers someone mentioned
