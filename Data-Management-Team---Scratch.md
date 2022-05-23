@@ -12,7 +12,7 @@ This is a scratch page for tracking links, questions, etc...
 ## Tasks
 
 * [ ] Investigate and pick API
-* [ ] Explore datasets in pandas
+* [ ] Explore query dataset on AWS in pandas
 * [ ] investigate https://icite.od.nih.gov
 * [ ] investigate coding author sex/gender
 * [ ] usable jupyter notebook
