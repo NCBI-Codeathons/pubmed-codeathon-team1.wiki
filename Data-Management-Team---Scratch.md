@@ -10,6 +10,7 @@ This is a scratch page for tracking links, questions, etc...
 * [MetaMap](https://lhncbc.nlm.nih.gov/ii/tools/MetaMap.html)
 * Census race and ethnicity by name
   * [Python Package for Ethnicity Classification](https://pypi.org/project/ethnicolr/)
+  * [Python Tutorial for Gender Classification](https://python.engineering/python-gender-identification-by-name-using-nltk/)
 * Potential sources of demographic data for baselines
   * [AAMC](https://www.aamc.org/data-reports/students-residents/report/facts) for US Medical School Gender & Race/Ethnicity
   * [Nature Index](https://www.natureindex.com/annual-tables/2021/institution/academic/all) (US and International) for Country and Institution
