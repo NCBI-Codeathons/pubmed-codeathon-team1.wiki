@@ -43,7 +43,7 @@ This is a scratch page for tracking links, questions, etc...
     * Regular GUI search, 10 results, sort by publication date, page 2 - https://pubmed.ncbi.nlm.nih.gov/?term=asthma&sort=pubdate&page=2
     * Preview eutils api call, 10 results, sort by publication date, page 1 - https://eutilspreview.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=asthma&sort=pubdate_desc&retmax=10
     * Preview eutils api call, 10 results, sort by publication date, page 2 - https://eutilspreview.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=asthma&sort=pubdate_desc&retmax=10&retstart=10
-* XML to JSON parser python script that Travis told us about - https://github.com/thoppe/bibcodex/blob/main/bibcodex/api/pubmed_parser/medline_parser.py
+* XML to JSON parser python script that Travis told us about - <https://github.com/thoppe/bibcodex/blob/main/bibcodex/api/pubmed_parser/medline_parser.py> ; I think this is really from <https://github.com/titipata/pubmed_parser> / <https://pypi.org/project/pubmed-parser/>
 
 ## Papers someone mentioned
 
