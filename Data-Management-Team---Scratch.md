@@ -20,11 +20,14 @@ This is a scratch page for tracking links, questions, etc...
 ## Tasks
 
 * [x] Investigate and pick API for PMIDs (Brian and Caroline)
-* [] Write PMIDs of Bestmatch and pub sort into CSVs (Brian and Caroline)
-* [x] Investigate and pick API for attributes from PMIDs (Shruthi and Alex)
-* [ ] investigate how to pull out author gender/race (Brooks and Ben)
-* [] Find derived attributes 
-* [ ] usable jupyter notebook 
+* [x] Write PMIDs of Bestmatch and pub sort into CSVs (Brian and Caroline)
+* [x] Download content from PMIDs (Brian, Shruthi and Alex)
+* [x] usable jupyter notebook 
+* [x] investigate how to pull out author gender/race (Brooks and Ben)
+* [] Get fields from Pubmed XML (Brian, Shruthi and Alex)
+* [] Find derived attributes from Pubmed (Shruthi and Alex)
+* [] How to present author gender/race for search results (Group, Brooks and Ben) --> maybe a bell curve
+* [] How do we summarize attributes for search results (Group, Shruthi and Alex)
 * [ ] investigate https://icite.od.nih.gov
 * [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
 
