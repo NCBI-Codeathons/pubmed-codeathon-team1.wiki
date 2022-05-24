@@ -19,11 +19,15 @@ This is a scratch page for tracking links, questions, etc...
 
 ## Tasks
 
-* [ ] Investigate and pick API (Brian and Caroline)
-* [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
-* [ ] investigate https://icite.od.nih.gov
-* [ ] investigate how to code author sex/gender (Brooks and Ben)
+* [x] Investigate and pick API for PMIDs (Brian and Caroline)
+* [] Write PMIDs of Bestmatch and pub sort into CSVs (Brian and Caroline)
+* [x] Investigate and pick API for attributes from PMIDs (Shruthi and Alex)
+* [ ] investigate how to pull out author gender/race (Brooks and Ben)
+* [] Find derived attributes 
 * [ ] usable jupyter notebook 
+* [ ] investigate https://icite.od.nih.gov
+* [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
+
 
 ## Papers someone mentioned
 
