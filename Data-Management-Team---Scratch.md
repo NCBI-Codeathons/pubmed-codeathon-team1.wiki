@@ -27,7 +27,7 @@ This is a scratch page for tracking links, questions, etc...
 * [] Get fields from Pubmed XML (Brian, Shruthi and Alex)
 * [] Find derived attributes from Pubmed (Shruthi and Alex)
 * [] How to present author gender/race for search results (Group, Brooks and Ben) --> maybe a bell curve
-* [] How do we summarize attributes for search results (Group, Shruthi and Alex)
+* [] How do we summarize attributes for search results (Group, Caroline, Shruthi and Alex)
 * [ ] investigate https://icite.od.nih.gov
 * [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
 
