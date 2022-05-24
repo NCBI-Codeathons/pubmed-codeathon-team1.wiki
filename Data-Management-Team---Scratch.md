@@ -28,6 +28,18 @@ This is a scratch page for tracking links, questions, etc...
 * [ ] investigate https://icite.od.nih.gov
 * [ ] Explore query dataset on AWS in pandas (Alex and Shruthi)
 
+## Notes
+
+* E-Utilities Notes
+  * Example queries using the search parameters of our interest
+    * Regular GUI search, 10 results, sort by best match, page 1 - https://pubmed.ncbi.nlm.nih.gov/?term=asthma
+    * Regular GUI search, 10 results, sort by best match, page 2 - https://pubmed.ncbi.nlm.nih.gov/?term=asthma&page=2
+    * Preview eutils api call, 10 results, sort by best match, page 1 - https://eutilspreview.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=asthma&sort=relevance&retmax=10
+    * Preview eutils api call, 10 results, sort by best match, page 2 - https://eutilspreview.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=asthma&sort=relevance&retmax=10&retstart=10
+    * Regular GUI search, 10 results, sort by publication date, page 1 - https://pubmed.ncbi.nlm.nih.gov/?term=asthma&sort=pubdate
+    * Regular GUI search, 10 results, sort by publication date, page 2 - https://pubmed.ncbi.nlm.nih.gov/?term=asthma&sort=pubdate&page=2
+    * Preview eutils api call, 10 results, sort by publication date, page 1 - https://eutilspreview.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=asthma&sort=pubdate_desc&retmax=10
+    * Preview eutils api call, 10 results, sort by publication date, page 2 - https://eutilspreview.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=asthma&sort=pubdate_desc&retmax=10&retstart=10
 
 ## Papers someone mentioned
 
